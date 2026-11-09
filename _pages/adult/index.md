@@ -15,7 +15,7 @@ Signups are closed for Winter 2026
 ## So what's this all about?
 
 [2026]({% link _pages/adult/2026.md %}) was a huge succes!
-Our [2027 _Winter Blast_ Adult League]({% link _pages/adult/2026.md %}) is coming!
+Our _2027 _Winter Blast_ Adult League_ is coming!
 
 <!--
 <div class="feature-cards">
@@ -74,18 +74,19 @@ for aspiring referees to gain experience in a low-stakes environment.
 ### Pre-Game
 
 * The league will provide game balls.
-* Captains should verify they have enough women to keep 2 on the field.
+* Captains should verify they have enough women to keep 3 on the field.
   If it will be a challenge, look for subs from other teams.
 * Captains should discuss mercy rules.
-* Adjust competition size as appropriate for player availability, skill, and fitness:
-  play 7v7, 8v8, or 9v9, but smaller-sided games are better on that field.
+* Adjust competition size as appropriate for player availability, skill, and fitness.
+  We're plying on a full regulation field, so default is 11v11.
 * Practices are not league events -- practice as you like, or don't. Up to you where, when, and if.
 
 ### Rules
 
 * _Substitutions are hockey style:_ exit the game and return as needed,
   don't wait for the ball to be out of play or the ref to acknowledge.
-* _Coed:_ at least 2 women on the game field at all times (not including goalkeepers).
+* _Coed:_ at least 3 women on the game field at all times (not including goalkeepers).
+* _Max 4 subs_
 * _Slide tackling_ is absolutely forbidden.
 * _Cleats without a toe cleat_ are required. Metal cleats are not permitted.
 * _Shin guards_ are recommended but not required.
@@ -112,9 +113,7 @@ A player is cautioned if guilty of: ...dissent by word or action; ...persistent 
 ### Substitutions
 
 * Registered players may join other teams _only during the regular season_.
-* A team may borrow only enough players to have 2 substitutes for their game.
-* When choosing between smaller-sided games (7v7 or 8v8) or 9v9 with borrowed
-  players, the league prefers smaller-sided games.
+* A team may borrow only enough players to have 4 substitutes for their game.
 
 ### 2027 Season Structure
 
@@ -129,7 +128,7 @@ The season will last 8 weeks:
     - No subs allowed
     - The new **_Winter Blast_ Coed League Kings and Queens of the Mountain** will reign for a year!
 
-The season will most likely begin on the 2nd weekend of January (1/9)
+The season will begin on the 2nd weekend of January (1/9)
 and end 8 weeks later (2/27).
 
 The end-of-season tournament will consist of 40m games, with two 15m halves
@@ -159,5 +158,5 @@ into this last slot of the day and play against the host.
 The results won't count for the season record.
 
 
-<small>_Last update: 2026-03-03_</small>
+<small>_Last update: 2026-11-09_</small>
 {: .small }
