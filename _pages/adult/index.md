@@ -27,7 +27,7 @@ Signups are closed for Winter 2026
 ## So what's this all about?
 
 [2026]({% link _pages/adult/2026.md %}) was a huge succes!
-Our *2027 _Winter Blast_ Adult League* is starting soon!
+Our **2027 _Winter Blast_ Adult League** is starting soon!
 
 
 ![image-left](/files/maasl-logo.png){: .align-left .third-width .gimme-space }
