@@ -8,42 +8,42 @@ toc: true
 toc_h_max: 1
 ---
 
-Signups are closed for Winter 2026
-<!-- ## >> [Sign up here!](https://forms.gle/ZiCswSHpYEN7u9Ey6) << -->
-{: .notice .info }
-
-## So what's this all about?
-
-[2026]({% link _pages/adult/2026.md %}) was a huge succes!
-Our _2027 _Winter Blast_ Adult League_ is coming!
-
 <!--
+Signups are closed for Winter 2026
+## >> [Sign up here!](https://forms.gle/AmXCFTJwBPY7FJy88) <<
+{: .notice .info }
+-->
+
 <div class="feature-cards">
   {% include feature-card.html 
      icon="snowflake" 
      title="Winter Soccer in Oakhurst" 
-     description="Co-ed adult soccer league, 7v7 or 9v9. 8 weeks, Jan 10 - Mar 1, on weekends. Make a team or join one -- no experience needed!"
-     card_url="https://forms.gle/ZiCswSHpYEN7u9Ey6"
+     description="Co-ed adult soccer league, 11v11. 8 weeks, Jan 9 - Mar 27, Saturdays only. Make a team or join one -- no experience needed!"
+     card_url="https://forms.gle/AmXCFTJwBPY7FJy88"
      button_text="Sign Up Now <i class=\"fas fa-futbol\" aria-hidden=\"true\"></i>"
-     button_url="https://forms.gle/ZiCswSHpYEN7u9Ey6" %}
+     button_url="https://forms.gle/AmXCFTJwBPY7FJy88" %}
 </div>
--->
+
+## So what's this all about?
+
+[2026]({% link _pages/adult/2026.md %}) was a huge succes!
+Our *2027 _Winter Blast_ Adult League* is starting soon!
 
 
 ![image-left](/files/maasl-logo.png){: .align-left .third-width .gimme-space }
 
-The winter adult league is a fundraiser for MAYSL's youth programs, and it's designed to be a
-casual, recreational soccer experience for the greater Oakhurst community of soccer-loving
+The winter adult league is a fundraiser for youth soccer in our community.  It's designed to
+be a casual, recreational soccer experience for the greater Oakhurst community of soccer-loving
 friends.  2026 was its first season.
 
 The season runs for 8 weeks, starting in early January, with games on Saturdays.
 
-Teams are 10-15+ players, coed, strictly 18 and over. Sign up with friends, make your own
-team, or we'll be happy to place you on one. Teams should be big enough that players can
+Teams are roughly 15-22 players, coed, strictly 18 and over. Sign up with friends, make your
+own team, or we'll be happy to place you on one. Teams should be big enough that players can
 miss some games -- this is supposed to be fun and low-commitment -- and should have enough
-women that they can keep 2 or more on the field during games.
+women that they can keep 3 or more on the field during games.
 
-7v7 games will be hosted at [the YHS field where MAYSL hosts U12 games]({% link _pages/schedules.md %}#game-fields).
+11v11 games will be hosted at [the full-sized YHS practice field, where MAYSL hosts U15 games]({% link _pages/schedules.md %}#game-fields).
 
 If you live closer to Mariposa, check out
 [Mariposa Soccer's Adult League](https://www.mariposasoccer.com/adult).
@@ -158,5 +158,5 @@ into this last slot of the day and play against the host.
 The results won't count for the season record.
 
 
-<small>_Last update: 2026-11-09_</small>
+<small>_Last update: 2026-12-10_</small>
 {: .small }

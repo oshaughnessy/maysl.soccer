@@ -189,14 +189,14 @@ defaults:
     values:
       layout: single
       sidebar: 
-        - title: Schedules
-          nav: schedules
+        #- title: Schedules
+        #  nav: schedules
         # Hardcoded: front matter and _config.yml can't use Liquid, so this
         # can't read `label` from _data/season.yml. Keep the two in sync.
-        - title: 2026/27 Signups
-          nav: signups
-        #title: Off-Season
-        #nav: off-season
+        #- title: 2026/27 Signups
+        #  nav: signups
+        - title: Off-Season
+          nav: off-season
       toc_sticky: true
   # _posts
   - scope:
